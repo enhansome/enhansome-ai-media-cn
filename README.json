@@ -15,11 +15,11 @@
             "id": 770153867,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T00:04:34Z",
-            "open_issues": 95,
+            "last_commit": "2026-11-29T00:04:00Z",
+            "open_issues": 96,
             "owner": "harry0703",
             "repo": "MoneyPrinterTurbo",
-            "stars": 146016,
+            "stars": 146219,
             "topics": [
               "ai-video-generator",
               "content-creation",
@@ -55,7 +55,7 @@
             "open_issues": 21,
             "owner": "FujiwaraChoki",
             "repo": "MoneyPrinter",
-            "stars": 14253,
+            "stars": 14257,
             "topics": [
               "automation",
               "chatgpt",
@@ -81,7 +81,7 @@
             "open_issues": 86,
             "owner": "RayVentura",
             "repo": "ShortGPT",
-            "stars": 8215,
+            "stars": 8217,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -113,7 +113,7 @@
             "open_issues": 26,
             "owner": "elebumm",
             "repo": "RedditVideoMakerBot",
-            "stars": 12575,
+            "stars": 12574,
             "topics": []
           },
           "first_seen": "2026-08-29T02:25:14.969Z"
@@ -134,7 +134,7 @@
             "open_issues": 10,
             "owner": "linyqh",
             "repo": "NarratoAI",
-            "stars": 11953,
+            "stars": 11957,
             "topics": [
               "aiagent",
               "aiops",
@@ -162,7 +162,7 @@
             "open_issues": 80,
             "owner": "ddean2009",
             "repo": "MoneyPrinterPlus",
-            "stars": 7390,
+            "stars": 7395,
             "topics": []
           },
           "first_seen": "2026-08-29T02:25:14.969Z"
@@ -183,7 +183,7 @@
             "open_issues": 174,
             "owner": "ATH-MaaS",
             "repo": "Pixelle-Video",
-            "stars": 30575,
+            "stars": 30591,
             "topics": [
               "aigc",
               "comfyui",
@@ -210,7 +210,7 @@
             "open_issues": 19,
             "owner": "YILS-LIN",
             "repo": "short-video-factory",
-            "stars": 6310,
+            "stars": 6317,
             "topics": [
               "ai",
               "automatic",
@@ -243,10 +243,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-16T06:55:27Z",
-            "open_issues": 358,
+            "open_issues": 360,
             "owner": "OpenMontageInc",
             "repo": "OpenMontage",
-            "stars": 83869,
+            "stars": 84078,
             "topics": [
               "agent",
               "agentic-ai",
@@ -287,7 +287,7 @@
             "open_issues": 14,
             "owner": "HITsz-TMG",
             "repo": "VideoClaw",
-            "stars": 1928,
+            "stars": 1929,
             "topics": [
               "agent",
               "aigc",
@@ -435,7 +435,7 @@
             "open_issues": 2,
             "owner": "Agions",
             "repo": "dramaxis",
-            "stars": 468,
+            "stars": 467,
             "topics": [
               "ai-video",
               "capcut",
@@ -495,7 +495,7 @@
             "open_issues": 14,
             "owner": "HITsz-TMG",
             "repo": "VideoClaw",
-            "stars": 1928,
+            "stars": 1929,
             "topics": [
               "agent",
               "aigc",
@@ -684,7 +684,7 @@
             "open_issues": 2,
             "owner": "xixihhhh",
             "repo": "clipforge",
-            "stars": 1455,
+            "stars": 1470,
             "topics": [
               "ai-ugc",
               "ai-video-creator",
@@ -722,7 +722,7 @@
             "id": 1264783597,
             "language": "Shell",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-31T10:45:48Z",
+            "last_commit": "2026-11-28T08:21:25Z",
             "open_issues": 0,
             "owner": "zhuixin8",
             "repo": "meiti-ai",
@@ -865,7 +865,7 @@
             "open_issues": 3,
             "owner": "threerocks",
             "repo": "article2media",
-            "stars": 589,
+            "stars": 594,
             "topics": [
               "agent-skills",
               "bilibili",
@@ -913,7 +913,7 @@
             "open_issues": 15,
             "owner": "hpcaitech",
             "repo": "Open-Sora",
-            "stars": 29956,
+            "stars": 29959,
             "topics": []
           },
           "first_seen": "2026-08-29T02:25:14.969Z"
@@ -934,7 +934,7 @@
             "open_issues": 394,
             "owner": "Wan-Video",
             "repo": "Wan2.1",
-            "stars": 17506,
+            "stars": 17512,
             "topics": [
               "aigc",
               "videogeneration"
@@ -958,7 +958,7 @@
             "open_issues": 499,
             "owner": "lllyasviel",
             "repo": "FramePack",
-            "stars": 17407,
+            "stars": 17406,
             "topics": []
           },
           "first_seen": "2026-08-29T02:25:14.969Z"
@@ -1007,7 +1007,7 @@
             "open_issues": 187,
             "owner": "Tencent-Hunyuan",
             "repo": "HunyuanVideo",
-            "stars": 12840,
+            "stars": 12842,
             "topics": [
               "diffusion-models",
               "diffusion-transformer",
@@ -1029,10 +1029,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-04-10T06:14:59Z",
-            "open_issues": 41,
+            "open_issues": 42,
             "owner": "Tencent-Hunyuan",
             "repo": "HunyuanVideo-1.5",
-            "stars": 4620,
+            "stars": 4624,
             "topics": [
               "image-to-video",
               "text-to-video",
@@ -1057,7 +1057,7 @@
             "open_issues": 320,
             "owner": "guoyww",
             "repo": "AnimateDiff",
-            "stars": 12305,
+            "stars": 12306,
             "topics": []
           },
           "first_seen": "2026-08-29T02:25:14.969Z"
@@ -1074,7 +1074,7 @@
             "id": 1124517530,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-22T02:42:07Z",
+            "last_commit": "2026-11-28T12:21:10Z",
             "open_issues": 1,
             "owner": "wwwzhouhui",
             "repo": "doubao-seedance-ttv-itv",
@@ -1099,7 +1099,7 @@
             "open_issues": 2,
             "owner": "xixihhhh",
             "repo": "clipforge",
-            "stars": 1455,
+            "stars": 1470,
             "topics": [
               "ai-ugc",
               "ai-video-creator",
@@ -1179,11 +1179,15 @@
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-27T11:01:45Z",
-            "open_issues": 201,
+            "open_issues": 206,
             "owner": "gitroomhq",
             "repo": "postiz-app",
-            "stars": 42551,
+            "stars": 42610,
             "topics": [
+              "agents",
+              "ai-agents",
+              "cli",
+              "mcp",
               "nextjs",
               "open-source",
               "open-source-social-media-scheduling-tool",
@@ -1214,7 +1218,7 @@
             "open_issues": 86,
             "owner": "dreammis",
             "repo": "social-auto-upload",
-            "stars": 17037,
+            "stars": 17074,
             "topics": [
               "agent-skills",
               "bilibili",
@@ -1242,7 +1246,7 @@
             "open_issues": 0,
             "owner": "kebenxiaoming",
             "repo": "matrix",
-            "stars": 995,
+            "stars": 996,
             "topics": [
               "douyin",
               "kuaishou",
@@ -1270,7 +1274,7 @@
             "open_issues": 5,
             "owner": "toki-plus",
             "repo": "video-mover",
-            "stars": 648,
+            "stars": 646,
             "topics": [
               "automation",
               "bot",
@@ -1301,7 +1305,7 @@
             "open_issues": 63,
             "owner": "brightbeanxyz",
             "repo": "brightbean-studio",
-            "stars": 2680,
+            "stars": 2684,
             "topics": [
               "agpl",
               "buffer-alternative",
@@ -1396,10 +1400,10 @@
             "language": "TypeScript",
             "license": "GPL-3.0",
             "last_commit": "2026-11-15T13:02:57Z",
-            "open_issues": 53,
+            "open_issues": 54,
             "owner": "wechatsync",
             "repo": "Wechatsync",
-            "stars": 6682,
+            "stars": 6684,
             "topics": [
               "blog",
               "chrome",
@@ -1430,7 +1434,7 @@
             "open_issues": 288,
             "owner": "biliup",
             "repo": "biliup",
-            "stars": 5680,
+            "stars": 5681,
             "topics": [
               "bilibili",
               "douyin",
@@ -1492,7 +1496,7 @@
             "open_issues": 0,
             "owner": "iniwap",
             "repo": "AIWriteX",
-            "stars": 2339,
+            "stars": 2341,
             "topics": [
               "agents",
               "ai-agents",
@@ -1534,7 +1538,7 @@
             "open_issues": 1,
             "owner": "Laihiujin",
             "repo": "Prism",
-            "stars": 132,
+            "stars": 133,
             "topics": [
               "auto-publish",
               "automation",
@@ -1570,11 +1574,11 @@
             "id": 995842113,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T23:57:01Z",
+            "last_commit": "2026-11-28T22:25:50Z",
             "open_issues": 17,
             "owner": "Jamailar",
             "repo": "Beav",
-            "stars": 2550,
+            "stars": 2560,
             "topics": [
               "ai-agents",
               "ai-tools",
@@ -1608,7 +1612,7 @@
             "id": 914194407,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:48:47Z",
+            "last_commit": "2026-11-28T10:52:40Z",
             "open_issues": 12,
             "owner": "claude89757",
             "repo": "wechat-on-airflow",
@@ -1637,7 +1641,7 @@
             "open_issues": 14,
             "owner": "fqscfqj",
             "repo": "Y2A-Auto",
-            "stars": 5165,
+            "stars": 5171,
             "topics": [
               "acfun",
               "bilibili"
@@ -1722,7 +1726,7 @@
             "open_issues": 218,
             "owner": "NanmiCoder",
             "repo": "MediaCrawler",
-            "stars": 71878,
+            "stars": 71922,
             "topics": []
           },
           "first_seen": "2026-08-29T02:25:14.969Z"
@@ -1769,7 +1773,7 @@
             "open_issues": 48,
             "owner": "ReaJason",
             "repo": "xhs",
-            "stars": 2241,
+            "stars": 2243,
             "topics": [
               "crawl",
               "python",
@@ -1849,11 +1853,11 @@
             "id": 140395644,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T03:58:17Z",
+            "last_commit": "2026-11-28T03:28:12Z",
             "open_issues": 16,
             "owner": "CharlesPikachu",
             "repo": "videodl",
-            "stars": 3321,
+            "stars": 3323,
             "topics": [
               "acfun",
               "baidu",
@@ -1921,11 +1925,11 @@
             "id": 995842113,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T23:57:01Z",
+            "last_commit": "2026-11-28T22:25:50Z",
             "open_issues": 17,
             "owner": "Jamailar",
             "repo": "Beav",
-            "stars": 2550,
+            "stars": 2560,
             "topics": [
               "ai-agents",
               "ai-tools",
@@ -1963,7 +1967,7 @@
             "open_issues": 4,
             "owner": "Evil0ctal",
             "repo": "Douyin_TikTok_Download_API",
-            "stars": 21599,
+            "stars": 21608,
             "topics": [
               "bilibili",
               "crawler",
@@ -2001,11 +2005,11 @@
             "id": 1288067014,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T02:00:49Z",
-            "open_issues": 27,
+            "last_commit": "2026-11-28T20:37:23Z",
+            "open_issues": 30,
             "owner": "3441293738",
             "repo": "creatorhub",
-            "stars": 4233,
+            "stars": 4268,
             "topics": [
               "automation",
               "bilibili",
@@ -2050,10 +2054,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-13T10:58:15Z",
-            "open_issues": 27,
+            "open_issues": 29,
             "owner": "Huanshere",
             "repo": "VideoLingo",
-            "stars": 19416,
+            "stars": 19424,
             "topics": [
               "ai-translation",
               "dubbing",
@@ -2077,10 +2081,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T02:31:20Z",
-            "open_issues": 50,
+            "open_issues": 49,
             "owner": "krillinai",
             "repo": "OpenCreator",
-            "stars": 14568,
+            "stars": 14580,
             "topics": [
               "agent-skills",
               "codex-cli",
@@ -2156,7 +2160,7 @@
             "open_issues": 197,
             "owner": "YaoFANGUK",
             "repo": "video-subtitle-remover",
-            "stars": 13946,
+            "stars": 13955,
             "topics": [
               "ai",
               "deepleanring",
@@ -2183,7 +2187,7 @@
             "open_issues": 32,
             "owner": "SYSTRAN",
             "repo": "faster-whisper",
-            "stars": 27073,
+            "stars": 27097,
             "topics": [
               "deep-learning",
               "inference",
@@ -2210,10 +2214,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-26T10:14:53Z",
-            "open_issues": 369,
+            "open_issues": 371,
             "owner": "ggml-org",
             "repo": "whisper.cpp",
-            "stars": 55591,
+            "stars": 55619,
             "topics": [
               "inference",
               "openai",
@@ -2241,7 +2245,7 @@
             "open_issues": 221,
             "owner": "WEIFENG2333",
             "repo": "VideoCaptioner",
-            "stars": 16642,
+            "stars": 16649,
             "topics": [
               "ai",
               "subtitle",
@@ -2424,7 +2428,7 @@
             "open_issues": 0,
             "owner": "liuzhao1225",
             "repo": "YouDub-Desktop",
-            "stars": 5905,
+            "stars": 5908,
             "topics": [
               "ai-dubbing",
               "ai-video-translation",
@@ -2463,10 +2467,10 @@
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-20T16:52:41Z",
-            "open_issues": 0,
+            "open_issues": 2,
             "owner": "xixihhhh",
             "repo": "hotclip",
-            "stars": 526,
+            "stars": 528,
             "topics": [
               "ai",
               "ai-clip-generator",
@@ -2534,11 +2538,11 @@
             "id": 1015815983,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T16:59:46Z",
-            "open_issues": 34,
+            "last_commit": "2026-11-28T15:53:02Z",
+            "open_issues": 27,
             "owner": "zhouxiaoka",
             "repo": "autoclip",
-            "stars": 17623,
+            "stars": 18139,
             "topics": [
               "ai-agent",
               "ai-video-editor",
@@ -2576,11 +2580,11 @@
             "id": 1326253135,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T17:28:37Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T07:47:31Z",
+            "open_issues": 3,
             "owner": "NOTBAD314",
             "repo": "2ByteASR",
-            "stars": 97,
+            "stars": 99,
             "topics": [
               "apple-silicon",
               "asr",
@@ -2715,7 +2719,7 @@
             "open_issues": 1,
             "owner": "jaykwok",
             "repo": "jav-sub",
-            "stars": 59,
+            "stars": 60,
             "topics": [
               "ctc",
               "cuda",
@@ -2752,10 +2756,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-21T08:22:40Z",
-            "open_issues": 34,
+            "open_issues": 35,
             "owner": "chatfire-AI",
             "repo": "huobao-drama",
-            "stars": 18056,
+            "stars": 18079,
             "topics": []
           },
           "first_seen": "2026-08-29T02:25:14.969Z"
@@ -2776,7 +2780,7 @@
             "open_issues": 1,
             "owner": "HBAI-Ltd",
             "repo": "Toonflow-app",
-            "stars": 23039,
+            "stars": 23145,
             "topics": [
               "ai-agents",
               "ai-comic",
@@ -2814,11 +2818,11 @@
             "id": 1152014383,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T12:21:52Z",
-            "open_issues": 89,
+            "last_commit": "2026-11-29T00:33:54Z",
+            "open_issues": 80,
             "owner": "ArcReel",
             "repo": "ArcReel",
-            "stars": 6813,
+            "stars": 6829,
             "topics": [
               "agentic-workflow",
               "ai-agent",
@@ -2857,10 +2861,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-27T00:42:47Z",
-            "open_issues": 34,
+            "open_issues": 35,
             "owner": "xuanyustudio",
             "repo": "LocalMiniDrama",
-            "stars": 2569,
+            "stars": 2577,
             "topics": [
               "ai",
               "ai-agent",
@@ -3058,7 +3062,7 @@
             "open_issues": 0,
             "owner": "parallelpan",
             "repo": "hongguo-downloader",
-            "stars": 585,
+            "stars": 692,
             "topics": [
               "batch-download",
               "cdrama",
@@ -3100,7 +3104,7 @@
             "open_issues": 2,
             "owner": "Agions",
             "repo": "dramaxis",
-            "stars": 468,
+            "stars": 467,
             "topics": [
               "ai-video",
               "capcut",
@@ -3173,7 +3177,7 @@
             "open_issues": 193,
             "owner": "JefferyHcool",
             "repo": "BiliNote",
-            "stars": 7838,
+            "stars": 7841,
             "topics": []
           },
           "first_seen": "2026-08-29T02:25:14.969Z"
@@ -3248,11 +3252,11 @@
             "id": 874718872,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T12:04:08Z",
+            "last_commit": "2026-11-28T04:19:18Z",
             "open_issues": 4,
             "owner": "modstart-lib",
             "repo": "aigcpanel",
-            "stars": 5840,
+            "stars": 5843,
             "topics": [
               "cosyvoice",
               "fishspeech",
@@ -3288,11 +3292,11 @@
             "id": 274495425,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T20:44:17Z",
-            "open_issues": 180,
+            "last_commit": "2026-11-28T12:08:55Z",
+            "open_issues": 184,
             "owner": "remotion-dev",
             "repo": "remotion",
-            "stars": 76188,
+            "stars": 76378,
             "topics": [
               "javascript",
               "react",
@@ -3323,7 +3327,7 @@
             "open_issues": 98,
             "owner": "Zulko",
             "repo": "moviepy",
-            "stars": 15225,
+            "stars": 15231,
             "topics": [
               "animation",
               "gif",
@@ -3370,10 +3374,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T01:46:42Z",
-            "open_issues": 12,
+            "open_issues": 14,
             "owner": "JuneYaooo",
             "repo": "rea-video",
-            "stars": 13992,
+            "stars": 14235,
             "topics": [
               "agent-skills",
               "ai-video",
@@ -3438,7 +3442,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:07:26.274Z",
+    "last_updated": "2026-11-29T00:47:01.786Z",
     "original_repository_info": {
       "archived": false,
       "description": "AI 视频制作与自媒体运营工具精选合集 — 涵盖一键生成、文生视频、多平台分发、字幕翻译等 150+ 开源项目，每周更新。",
@@ -3450,7 +3454,7 @@
       "open_issues": 9,
       "owner": "JuneYaooo",
       "repo": "awesome-ai-media-cn",
-      "stars": 428,
+      "stars": 429,
       "topics": [
         "ai-video",
         "automation",
